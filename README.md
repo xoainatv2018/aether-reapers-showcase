@@ -1,17 +1,9 @@
 # Aether Reapers: Cosmic Horde
 
-A cosmic action game project built with TypeScript for Android.
+A mobile action game where players survive waves of enemies.
 
-## Project overview
+![Aether Reapers: Cosmic Horde gameplay preview](assets/aether-reapers-demo.png)
 
-- **Platform:** Android
-- **Technology:** TypeScript
-- **Availability:** No public build is linked yet.
-
-## Screenshots
-
-Approved public screenshots are not available yet.
-
----
-
-This repository is a portfolio page only. The commercial game source, configuration, production assets, and internal release documentation remain private.
+**Platform:** Android  
+**Demo:** Screenshot preview only  
+**Source:** Private. This repository contains a portfolio preview only.
